@@ -1,0 +1,13 @@
+{
+  "name": "shelf",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small reading-list app",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}

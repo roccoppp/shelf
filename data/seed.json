@@ -1,0 +1,10 @@
+[
+  { "id": "b01", "title": "The Left Hand of Darkness", "author": "Ursula K. Le Guin", "pages": 304, "pagesRead": 304, "status": "done", "rating": 5, "addedAt": "2026-01-08T09:00:00.000Z" },
+  { "id": "b02", "title": "all about love", "author": "bell hooks", "pages": 240, "pagesRead": 240, "status": "done", "rating": 4, "addedAt": "2026-02-11T09:00:00.000Z" },
+  { "id": "b03", "title": "Piranesi", "author": "Susanna Clarke", "pages": 272, "pagesRead": 272, "status": "done", "rating": 5, "addedAt": "2026-03-02T09:00:00.000Z" },
+  { "id": "b04", "title": "The Design of Everyday Things", "author": "Don Norman", "pages": 368, "pagesRead": 368, "status": "done", "rating": null, "addedAt": "2026-03-19T09:00:00.000Z" },
+  { "id": "b05", "title": "Ficciones", "author": "Jorge Luis Borges", "pages": 174, "pagesRead": 96, "status": "reading", "rating": null, "addedAt": "2026-05-04T09:00:00.000Z" },
+  { "id": "b06", "title": "A Philosophy of Software Design", "author": "John Ousterhout", "pages": 196, "pagesRead": 41, "status": "reading", "rating": null, "addedAt": "2026-06-15T09:00:00.000Z" },
+  { "id": "b07", "title": "Kindred", "author": "Octavia E. Butler", "pages": 288, "pagesRead": 0, "status": "want", "rating": null, "addedAt": "2026-07-21T09:00:00.000Z" },
+  { "id": "b08", "title": "Invisible Cities", "author": "Italo Calvino", "pages": 165, "pagesRead": 0, "status": "want", "rating": null, "addedAt": "2026-08-30T09:00:00.000Z" }
+]
